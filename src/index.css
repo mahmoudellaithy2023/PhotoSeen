@@ -1,0 +1,17 @@
+@import "tailwindcss";
+@theme {
+  --color-mainColor: #20c36b;
+}
+@utility container {
+  margin: auto;
+  @media (width >= 93rem /* 1280px */) {
+    max-width: 93rem /* 1280px */;
+  }
+}
+.active {
+  font-weight: 900;
+  color: #20c36b;
+}
+body {
+  background-color: black;
+}
